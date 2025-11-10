@@ -6,7 +6,7 @@ export default function App(){
         {
           method :"DELETE" // método DELETE remove o registro
 
-        })
+        }) // Condições
         if (response.status !== 404){
           console.log("Usuário removido com sucesso!")}
           else 
